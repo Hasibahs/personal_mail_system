@@ -1,9 +1,12 @@
 .footer {
-  background-color: #333; /* Your desired background color */
-  color: white; /* Your desired text color */
+  background-color: #333;
+  /* Your desired background color */
+  color: white;
+  /* Your desired text color */
   display: flex;
   justify-content: space-between;
-  padding: 20px; /* Adjust padding as needed */
+  padding: 20px;
+  /* Adjust padding as needed */
   align-items: center;
 }
 
@@ -23,24 +26,24 @@
 }
 
 .footer-logo {
-  width: 150px; 
-  height: auto; 
-  margin-bottom: 20px; 
+  width: 150px;
+  height: auto;
+  margin-bottom: 20px;
 }
 
 .footer-newsletter input[type="email"] {
   padding: 10px;
   margin-bottom: 10px;
-  border: 1px solid #ccc; 
-  border-radius: 4px; 
+  border: 1px solid #ccc;
+  border-radius: 4px;
 }
 
 .footer-newsletter button {
   padding: 10px 20px;
-  background-color: #007bff; 
+  background-color: #007bff;
   color: white;
   border: none;
-  border-radius: 4px; /* Adjust border-radius as needed */
+  border-radius: 4px;
   cursor: pointer;
 }
 
@@ -50,18 +53,18 @@
 }
 
 .footer-links nav a {
-  color: white; /* Adjust link color as needed */
+  color: white;
   text-decoration: none;
-  margin-bottom: 5px; /* Adjust spacing as needed */
+  margin-bottom: 5px;
 }
 
 .footer-links img.footer-logo {
-  margin-bottom: 20px; /* Adjust spacing as needed */
+  margin-bottom: 20px;
 }
 
 .footer-bottom {
   text-align: center;
-  margin-top: 20px; /* Adjust spacing as needed */
-  border-top: 1px solid #ccc; /* Adjust border as needed */
-  padding-top: 10px; /* Adjust padding as needed */
+  margin-top: 20px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
 }

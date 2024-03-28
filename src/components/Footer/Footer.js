@@ -1,6 +1,6 @@
-import React from 'react';
-import '../Footer/footer.css';
-import logo from '../icons/fin_logo.png'; 
+import React from "react";
+import "../Footer/footer.css";
+import logo from "../icons/fin_logo.png";
 
 function Footer() {
   return (
@@ -17,7 +17,6 @@ function Footer() {
           <a href="/about">About us</a>
           <a href="/services">Services & Facilities</a>
           <a href="/faq">FAQ</a>
-          {/*other links as needed */}
         </nav>
       </div>
       <div className="footer-bottom">

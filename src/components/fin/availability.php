@@ -15,7 +15,7 @@ $conn = new mysqli($host, $username, $password, $dbname);
 
 if ($conn->connect_error) {
     echo json_encode(["success" => false, "message" => "Connection failed: " . $conn->connect_error]);
-    exit; 
+    exit;
 }
 
 header('Access-Control-Allow-Origin: http://localhost:3000');
@@ -24,7 +24,7 @@ header('Access-Control-Allow-Headers: Content-Type');
 header('Content-Type: application/json');
 
 $inputJSON = file_get_contents('php://input');
-$input = json_decode($inputJSON, true); 
+$input = json_decode($inputJSON, true);
 
 if (!isset($input['userId']) || !isset($input['roomTypes'])) {
     echo json_encode(["success" => false, "message" => "Missing required fields"]);
@@ -32,7 +32,7 @@ if (!isset($input['userId']) || !isset($input['roomTypes'])) {
 }
 
 $user_id = $input['userId'];
-$success = true; 
+$success = true;
 
 $stmt = $conn->prepare("INSERT INTO availability (user_id, room_type, rooms_available, start_date, end_date, price) VALUES (?, ?, ?, ?, ?, ?)");
 
@@ -41,18 +41,19 @@ foreach ($input['roomTypes'] as $room) {
     $startDate = date('Y-m-d', strtotime($room['startDate'])); // Y-m-d format
     $endDate = date('Y-m-d', strtotime($room['endDate'])); // Y-m-d format
 
-    $stmt->bind_param("issssd", 
+    $stmt->bind_param(
+        "issssd",
         $user_id,
-        $room['roomType'], 
-        $room['roomsAvailable'], 
-        $startDate, 
-        $endDate, 
+        $room['roomType'],
+        $room['roomsAvailable'],
+        $startDate,
+        $endDate,
         $room['price']
     );
-    
+
     if (!$stmt->execute()) {
-        $success = false; 
-        break; 
+        $success = false;
+        break;
     }
 }
 
@@ -64,4 +65,3 @@ if ($success) {
 
 $stmt->close();
 $conn->close();
-?>
