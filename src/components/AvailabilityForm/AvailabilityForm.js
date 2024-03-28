@@ -63,9 +63,7 @@ function AvailabilityForm() {
   const handleSubmit = async (event) => {
     event.preventDefault();
 
-    // 'userId' will be replace with the actual ID from your authentication
     const userId = 1;
-    // Transform the dates into 'YYYY-MM-DD' format
     const transformedAvailability = availability.map((entry) => ({
       ...entry,
       startDate: formatDate(entry.startDate),
@@ -92,6 +90,7 @@ function AvailabilityForm() {
       console.error("There was an error submitting the form:", error);
     }
   };
+
   // function to transform date to 'YYYY-MM-DD' format
   function formatDate(date) {
     return new Date(date).toISOString().split("T")[0];
@@ -111,7 +110,7 @@ function AvailabilityForm() {
               >
                 <option value="Single Room">Single Room</option>
                 <option value="Double Room">Double Room</option>
-                {/* Add more room types */}
+                {/* we can add more room type like. Delux */}
               </select>
             </label>
             <label>

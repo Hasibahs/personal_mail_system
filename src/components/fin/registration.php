@@ -3,7 +3,7 @@ ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
-header('Access-Control-Allow-Origin: http://localhost:3000');
+header('Access-Control-Allow-Origin: http://localhost:3000'); //React 
 header('Access-Control-Allow-Methods: POST, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type');
 header('Content-Type: application/json');
@@ -32,9 +32,9 @@ $role = isset($data['role']) ? $data['role'] : 'user';
 
 $stmt = $conn->prepare("INSERT INTO users (hotel_name, email, password, role) VALUES (?, ?, ?, ?)");
 
-$hashedPassword = password_hash($data['password'], PASSWORD_DEFAULT); 
+$hashedPassword = password_hash($data['password'], PASSWORD_DEFAULT);
 
-$stmt->bind_param("ssss", $data['hotelName'], $data['email'], $hashedPassword, $role); 
+$stmt->bind_param("ssss", $data['hotelName'], $data['email'], $hashedPassword, $role);
 
 if ($stmt->execute()) {
     echo json_encode(["message" => "User registered successfully"]);
@@ -44,4 +44,3 @@ if ($stmt->execute()) {
 
 $stmt->close();
 $conn->close();
-?>
