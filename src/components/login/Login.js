@@ -7,12 +7,12 @@ function Login() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loginError, setLoginError] = useState("");
-  const navigate = useNavigate(); // Initialize useNavigate
+  const navigate = useNavigate();
 
   const handleLogin = async (event) => {
     event.preventDefault();
 
-    // Send credentials to the backend
+
     try {
       const response = await fetch("http://localhost/fin/login.php", {
         method: "POST",
@@ -41,7 +41,7 @@ function Login() {
       setLoginError(error.message || "Failed to login.");
     }
   };
-  // Redirection for registration not handled here, should be handled via Link or history.push
+
 
   return (
     <div className="login-container">
