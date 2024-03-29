@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Mar 27, 2024 at 12:25 PM
+-- Generation Time: Mar 29, 2024 at 11:44 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -75,7 +75,10 @@ INSERT INTO `users` (`id`, `hotel_name`, `email`, `password`, `role`) VALUES
 (5, 'Admin', 'admin@mail.com', '$2y$10$VA1quc1u0dwfKGFueluvXOdvfJMbhhW2Vl6Cyo4jk2Obc6957fYRK', 'admin'),
 (6, 'Admin 2', 'admin2@mail.com', '$2y$10$K9z7EeCdqgnDPJyen5nzp.uim45QCDggmjGuqmOVPnBNEuH4ev1Gy', 'admin'),
 (7, 'user10', 'user10@mail.com', '$2y$10$i1Bkrw21i88P7HKcT2bzWeh00rBfaWgsHCTlvvQfOHUFIJ8Urltt6', 'user'),
-(8, 'Testing Hotel', 'test1@gmail.com', '$2y$10$0bL4OTENxIduwwTtMfi7f.wI6i8Tp4CZZjOOxjIBU5402ohitW3c.', 'user');
+(8, 'Testing Hotel', 'test1@gmail.com', '$2y$10$0bL4OTENxIduwwTtMfi7f.wI6i8Tp4CZZjOOxjIBU5402ohitW3c.', 'user'),
+(9, 'Testing hotel', 'test1@gmail.com', '$2y$10$za9jnLkGWMh8PxOE/9VBbeUNejSi10Wgzr.kXbqMYNaxmx2yul87a', 'admin'),
+(10, 'admin', 'admin@gmail.com', '$2y$10$bgUl8.m560sul7.HSWjmReN229OuPlzYvMTBGfHZ3L5ImQ18/V6B6', 'admin'),
+(11, 'user testing hotel', 'user@gmail.com', '$2y$10$3CgZ9EhpkPhYqm3VQR5O4OmNEu85IJvxmzK7CTEJjHLQWxb/l28yG', 'user');
 
 --
 -- Indexes for dumped tables
@@ -108,7 +111,7 @@ ALTER TABLE `availability`
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=12;
 
 --
 -- Constraints for dumped tables
